@@ -1,0 +1,98 @@
+[
+  {
+    "name": "iphone",
+    "price": 156,
+    "feature": true,
+    "company": "apple"
+  },
+  {
+    "name": "samsung galaxy s21",
+    "price": 120,
+    "feature": true,
+    "company": "samsung"
+  },
+  {
+    "name": "google pixel 6",
+    "price": 110,
+    "feature": true,
+    "company": "google"
+  },
+  {
+    "name": "google1 pixel1 6",
+    "price": 110,
+    "feature": true,
+    "company": "google"
+  },
+  {
+    "name": "oneplus 9",
+    "price": 90,
+    "feature": false,
+    "company": "oneplus"
+  },
+  {
+    "name": "xiaomi mi 11",
+    "price": 80,
+    "feature": false,
+    "company": "xiaomi"
+  },
+  {
+    "name": "sony xperia 5",
+    "price": 75,
+    "feature": false,
+    "company": "sony"
+  },
+  {
+    "name": "nokia g50",
+    "price": 60,
+    "feature": false,
+    "company": "nokia"
+  },
+  {
+    "name": "motorola edge",
+    "price": 85,
+    "feature": false,
+    "company": "motorola"
+  },
+  {
+    "name": "lg velvet",
+    "price": 70,
+    "feature": false,
+    "company": "lg"
+  },
+  {
+    "name": "huawei p50",
+    "price": 95,
+    "feature": false,
+    "company": "huawei"
+  },
+  {
+    "name": "oppo reno",
+    "price": 65,
+    "feature": false,
+    "company": "oppo"
+  },
+  {
+    "name": "realme 8",
+    "price": 50,
+    "feature": false,
+    "company": "realme"
+  },
+  {
+    "name": "vivo x60",
+    "price": 88,
+    "feature": false,
+    "company": "vivo"
+  },
+  {
+    "name": "zte axon",
+    "price": 55,
+    "feature": false,
+    "company": "zte"
+  },
+  {
+    "name": "asus rog phone 5",
+    "price": 140,
+    "feature": true,
+    "company": "asus"
+  }
+]
